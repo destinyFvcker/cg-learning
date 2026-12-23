@@ -19,7 +19,7 @@
 
 #![allow(unused)]
 
-use std::{os::macos::raw::stat, sync::Arc};
+use std::sync::Arc;
 
 use wgpu::{VertexBufferLayout, util::DeviceExt};
 use winit::{
